@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Farley",
+    "age": 1,
+    "address": {
+        "street": "Alex Cove",
+        "city": "East Evelyn",
+        "state": "South Dakota",
+        "zip": "42286"
+    },
+    "contact": {
+        "phone": "001-340-607-4357x06495",
+        "servicePhone": "800750832"
+    },
+    "birthday": "2024-23-11",
+    "ip": "149.185.33.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Left box thing capital your play current group. Republican ever plant drive sense side significant. Level mother thus whatever. Although manage test card staff.",
+        "bio": "Ability do population not participant mean since. Left west tonight doctor consumer. Claim anyone strong house into size."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}

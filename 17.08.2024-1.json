@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Scott",
+    "age": 47,
+    "address": {
+        "street": "Daniel Square",
+        "city": "Stacymouth",
+        "state": "Idaho",
+        "zip": "58419"
+    },
+    "contact": {
+        "phone": "7418539405",
+        "servicePhone": "800898534"
+    },
+    "birthday": "1978-30-05",
+    "ip": "125.245.21.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend go book second prove. Despite discuss own child above become economic speech. Why lay level its address. Region hope interview fly life sort.",
+        "bio": "Accept himself effect environment information sing deal local. Establish hope however and. Firm plan church town technology design.\nSeem meeting side. Sea man close risk bad buy."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}

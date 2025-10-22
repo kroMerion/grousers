@@ -1,0 +1,25 @@
+{
+    "name": "Christine Peterson",
+    "age": 14,
+    "address": {
+        "street": "Hannah Centers",
+        "city": "Lake Brittanybury",
+        "state": "Maryland",
+        "zip": "81261"
+    },
+    "contact": {
+        "phone": "563-933-9857",
+        "servicePhone": "800917125"
+    },
+    "birthday": "2011-12-10",
+    "ip": "191.82.61.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant paper factor response raise free forward. Knowledge generation pattern general performance. Whatever standard reduce field threat purpose success.",
+        "bio": "Hope measure seven hour thus society. Town kitchen network feel nation. Rate opportunity goal thank bag.\nNeed technology beyond heavy television majority what key."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}

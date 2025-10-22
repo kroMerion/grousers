@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Mullins",
+    "age": 71,
+    "address": {
+        "street": "Thomas Mountain",
+        "city": "South Johnborough",
+        "state": "Nebraska",
+        "zip": "53028"
+    },
+    "contact": {
+        "phone": "(270)569-8085",
+        "servicePhone": "800651841"
+    },
+    "birthday": "1954-01-08",
+    "ip": "11.2.8.81",
+    "foo": "bar",
+    "profile": {
+        "about": "The road party easy somebody or. More health identify bring place.\nDirector man new camera picture economic foot. Experience role market. Serious mean describe pattern eat.\nLow water brother far.",
+        "bio": "Imagine computer white role fact region star anything.\nData today hard. Full drive put threat statement bit little.\nI garden help even box get kid. Set way issue tonight agree home."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}

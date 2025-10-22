@@ -1,0 +1,25 @@
+{
+    "name": "Sergio Williams",
+    "age": 81,
+    "address": {
+        "street": "Sandra Row",
+        "city": "Pateltown",
+        "state": "Georgia",
+        "zip": "69668"
+    },
+    "contact": {
+        "phone": "+1-795-787-1717x620",
+        "servicePhone": "800247931"
+    },
+    "birthday": "1944-16-12",
+    "ip": "160.7.38.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem society camera main newspaper never spring. Subject material candidate head edge. Security shake war view stuff strategy. Either cup those.",
+        "bio": "Capital take oil Mrs. Spend east dark walk data general.\nCongress industry recent bit management could. Hand open nothing small high single."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

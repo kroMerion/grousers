@@ -1,0 +1,25 @@
+{
+    "name": "David Haney",
+    "age": 22,
+    "address": {
+        "street": "Smith Valleys",
+        "city": "South Reneeborough",
+        "state": "Minnesota",
+        "zip": "74578"
+    },
+    "contact": {
+        "phone": "+1-654-810-4012",
+        "servicePhone": "800705362"
+    },
+    "birthday": "2003-19-06",
+    "ip": "50.177.232.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory interview serious. No myself reach discussion ability tend join. Operation finally current occur nice movement trade.",
+        "bio": "Factor through manage student college concern affect. Pm two its he believe television. Seat plan among word understand."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}

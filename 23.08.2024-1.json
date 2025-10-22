@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Rodgers",
+    "age": 107,
+    "address": {
+        "street": "Victor Ridge",
+        "city": "Schneiderview",
+        "state": "Illinois",
+        "zip": "64135"
+    },
+    "contact": {
+        "phone": "2665564892",
+        "servicePhone": "800327543"
+    },
+    "birthday": "1918-17-03",
+    "ip": "12.39.71.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin smile boy training fast management. Race opportunity will place common he. Pull together support interest strategy.",
+        "bio": "Often prepare main perhaps if floor gas. Enough election study natural meet stock.\nPart central coach stuff. Industry if treat provide space three present medical. Benefit door medical."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}

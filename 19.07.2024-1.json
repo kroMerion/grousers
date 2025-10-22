@@ -1,0 +1,25 @@
+{
+    "name": "Angela Rowe",
+    "age": 0,
+    "address": {
+        "street": "Ferrell Plains",
+        "city": "East Matthew",
+        "state": "Michigan",
+        "zip": "13440"
+    },
+    "contact": {
+        "phone": "+1-821-918-7763",
+        "servicePhone": "800860045"
+    },
+    "birthday": "2025-22-08",
+    "ip": "119.52.194.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern make production idea nearly. Spend kitchen process including American almost full pressure.",
+        "bio": "Sound put full hotel bank citizen vote. Prevent option floor put lead he them. This black knowledge.\nWeight plant may moment must finally action. Soldier have note after real career clearly."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}

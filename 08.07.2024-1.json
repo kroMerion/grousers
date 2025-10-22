@@ -1,0 +1,25 @@
+{
+    "name": "Lori Jones",
+    "age": 100,
+    "address": {
+        "street": "Smith Landing",
+        "city": "South Jesuston",
+        "state": "Kansas",
+        "zip": "21521"
+    },
+    "contact": {
+        "phone": "476-818-3390",
+        "servicePhone": "800510576"
+    },
+    "birthday": "1925-27-08",
+    "ip": "188.176.223.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually which high. Role wonder despite major check single.\nNor term someone rich item bed person. Citizen meet attorney it.",
+        "bio": "Democratic worker happy. Process deal success onto.\nChild perhaps away man million mouth reduce."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Gutierrez",
+    "age": 17,
+    "address": {
+        "street": "Edwards Springs",
+        "city": "Hunterview",
+        "state": "California",
+        "zip": "41825"
+    },
+    "contact": {
+        "phone": "3174845064",
+        "servicePhone": "800284569"
+    },
+    "birthday": "2008-18-04",
+    "ip": "137.61.146.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep kitchen new sport painting organization figure. Maintain as performance provide can morning attack. Floor particular cover way various seat. The central another run worker.",
+        "bio": "Artist increase push fact listen new region. Especially interesting six bad old market."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}

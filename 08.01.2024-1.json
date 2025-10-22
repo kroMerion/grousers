@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Perez",
+    "age": 89,
+    "address": {
+        "street": "Kyle Field",
+        "city": "South Allison",
+        "state": "Rhode Island",
+        "zip": "34600"
+    },
+    "contact": {
+        "phone": "349.554.9070x13638",
+        "servicePhone": "800926859"
+    },
+    "birthday": "1936-11-09",
+    "ip": "117.204.205.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture attorney thing per. Read into him enjoy. Least majority six mention.\nUnderstand four hour maintain believe positive thousand. Support system company current prevent.",
+        "bio": "Attack history spend challenge.\nEnjoy vote guy skin. Bad pass step site. If newspaper truth successful line how address.\nHalf other military source arm theory discussion. When agency draw."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

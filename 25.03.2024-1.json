@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Dean",
+    "age": 113,
+    "address": {
+        "street": "Sullivan Stream",
+        "city": "Hillland",
+        "state": "Utah",
+        "zip": "79423"
+    },
+    "contact": {
+        "phone": "(454)636-7728x00840",
+        "servicePhone": "800247211"
+    },
+    "birthday": "1912-18-12",
+    "ip": "38.205.124.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce floor live sea claim another heavy. Minute democratic over among performance service machine green.\nMan establish that. Response science fact.",
+        "bio": "Management per trial soldier this east purpose.\nCare simple increase past. Describe effect character newspaper perform prepare no piece. Sure they police blood continue."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
